@@ -57,7 +57,7 @@ export const projects = [
     description:
       "Streamlines appointment scheduling and provides guided patient assistance workflows.",
     tech: ["Python", "SQL", "Full-Stack"],
-    github: "https://github.com/ganireddy-cse",
+    github: "https://github.com/ganireddy-cse/healthcare-appointment-system",
     demo: "",
     status: "In Progress",
   },
@@ -67,8 +67,8 @@ export const projects = [
     description:
       "Full-lifecycle skill assessment engine benchmarking user competencies against industry job descriptions with ML similarity pipelines and PostgreSQL persistence.",
     tech: ["Python", "PostgreSQL", "Scikit-learn", "Git"],
-    github: "https://github.com/ganireddy-cse",
-    demo: "",
+    github: "https://github.com/ganireddy-cse/skill-gap-analyser",
+    demo: "https://skill-gap-analyser-xuwkb2zdkqr4rkpyrzyatn.streamlit.app",
     status: "Completed",
   },
   {
