@@ -77,8 +77,8 @@ export const projects = [
     description:
       "Personal finance tracker with customizable budgets, indexed PostgreSQL schema, real-time balance sheets, and strict input validation.",
     tech: ["Python", "PostgreSQL", "SQL", "Git"],
-    github: "https://github.com/ganireddy-cse",
-    demo: "",
+    github: "https://github.com/ganireddy-cse/expense-calculator",
+    demo: "https://expense-calculator-cb9bnv7r3zdbj7c3e7pglp.streamlit.app",
     status: "Completed",
   },
 ];
